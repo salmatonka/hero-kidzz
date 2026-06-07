@@ -12,7 +12,7 @@ export const fontBangla = localFont({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://hero-kidz.vercel.app"),
+  // metadataBase: new URL(""),
 
   title: {
     default: "HeroKidz | Smart Learning Toys for Kids",
